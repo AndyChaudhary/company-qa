@@ -13,7 +13,7 @@ Example questions that work:
 
 **C1: The $15-an-hour expert.** Researching a company normally needs an analyst who digs through many sources. This app answers common company questions in plain language, using one trusted data source, and shows which field each answer came from. Anyone can check the answer, so it works as a first step before a specialist is needed.
 
-**What it doesn't do:** it does not replace an analyst. It answers only from Crustdata's data, so questions outside that data (such as the CEO or revenue) get an honest "not in the data" reply.
+**What it doesn't do:** It does not replace an analyst. It answers only from Crustdata's data, so questions outside that data (such as the CEO or revenue) get an honest "not in the data" reply.
 
 Limitation: leadership details such as the CEO are not in the Crustdata data, so the app says it doesn't have that information.
 
